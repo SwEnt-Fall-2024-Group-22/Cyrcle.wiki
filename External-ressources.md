@@ -3,6 +3,7 @@ _This page groups all external ressources used to make Cyrcle_
 
 #### Design (wireframes, mockups, screen linking)
 - [Figma](https://www.figma.com/design/glKpOCnBOjzx8mTTJUkyqH/Cyrcle?node-id=4-2&t=axZO6k6pPJuiWDin-1)
+- [Figma for M1](https://www.figma.com/design/glKpOCnBOjzx8mTTJUkyqH/Cyrcle?node-id=328-723&t=VQ3H1YDBnWGKtL3M-1)
 
 #### Stand-up Meeting
 - [Google sheets](https://docs.google.com/spreadsheets/d/1IViGNU4zznMzSOWDx6jmGWwmXmmsuxBP_Pyf7g6Ipfg/edit?usp=sharing)
