@@ -13,3 +13,4 @@ _This page groups all external ressources used to make Cyrcle_
 #### Individual Retrospective 
  [Sean Perazzolo](https://docs.google.com/spreadsheets/d/12kIPuKpiF18pZUp82EQ5L3rjclzN0nj7/edit?usp=sharing&ouid=106471243041570079207&rtpof=true&sd=true) |
 [Mattéo Kyle Santini](https://docs.google.com/spreadsheets/d/16Uzcz-AmVM12OYZ3IYPvm8UoAgbwIi5E/edit?usp=sharing&ouid=111521969931380679781&rtpof=true&sd=true) | [André Peiry](https://docs.google.com/spreadsheets/d/1ZNlUTDxe3YhMWAkJ1CqCwMbRCGCeo7O-/edit?usp=sharing&ouid=108783439908696959109&rtpof=true&sd=true) | 
+[Louis James Vasseur](https://docs.google.com/spreadsheets/d/1I4IHEc9trr0GCXaca2f7GqhNjfzqG__g/edit?gid=1879341638#gid=1879341638)
