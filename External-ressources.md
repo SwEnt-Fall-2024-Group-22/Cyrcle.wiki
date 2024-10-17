@@ -15,5 +15,5 @@ _This page groups all external ressources used to make Cyrcle_
 [Mattéo Kyle Santini](https://docs.google.com/spreadsheets/d/16Uzcz-AmVM12OYZ3IYPvm8UoAgbwIi5E/edit?usp=sharing&ouid=111521969931380679781&rtpof=true&sd=true) | [André Peiry](https://docs.google.com/spreadsheets/d/1ZNlUTDxe3YhMWAkJ1CqCwMbRCGCeo7O-/edit?usp=sharing&ouid=108783439908696959109&rtpof=true&sd=true) | 
 [Louis James Vasseur](https://docs.google.com/spreadsheets/d/1I4IHEc9trr0GCXaca2f7GqhNjfzqG__g/edit?gid=1879341638#gid=1879341638) |
 [Maria Bennani](https://docs.google.com/spreadsheets/d/1mU_neITBXVZ_M5qFl6gYDyhHs6P7qrpA/edit?usp=sharing&ouid=106619900367672866588&rtpof=true&sd=true) |
-[Alexandre Majchrzak]()
+[Alexandre Majchrzak]() |
 [Julien Pierre Barozet](https://docs.google.com/spreadsheets/d/1H_-kegxXi01HpkGJfEG4LE3qZiioE-h8/edit?usp=sharing&ouid=111772848728395684362&rtpof=true&sd=true)
