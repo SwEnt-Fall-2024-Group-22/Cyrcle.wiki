@@ -1,7 +1,7 @@
 _This page groups all external ressources used to make Cyrcle_
 
 
-#### Main user flows (wireframes, mockups, and screen linking between mockup screens)
+#### Design (wireframes, mockups, and screen linking between mockup screens)
 - [Figma](https://www.figma.com/design/glKpOCnBOjzx8mTTJUkyqH/Cyrcle?node-id=4-2&t=axZO6k6pPJuiWDin-1)
 
 #### Stand-up Meeting
