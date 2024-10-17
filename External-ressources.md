@@ -11,4 +11,4 @@ _This page groups all external ressources used to make Cyrcle_
 - [Google sheets](https://docs.google.com/spreadsheets/d/1gN31uyFFpGHFo6NjRnmD1VV84eNcCK1DuEFRQKEx4ww/edit?usp=sharing)
 
 #### Individual Retrospective 
-- [Sean](https://docs.google.com/spreadsheets/d/12kIPuKpiF18pZUp82EQ5L3rjclzN0nj7/edit?usp=sharing&ouid=106471243041570079207&rtpof=true&sd=true)
+- [Sean Perazzolo](https://docs.google.com/spreadsheets/d/12kIPuKpiF18pZUp82EQ5L3rjclzN0nj7/edit?usp=sharing&ouid=106471243041570079207&rtpof=true&sd=true)
