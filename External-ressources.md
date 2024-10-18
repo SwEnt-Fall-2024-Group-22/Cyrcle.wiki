@@ -17,3 +17,6 @@ _This page groups all external ressources used to make Cyrcle_
 [Maria Bennani](https://docs.google.com/spreadsheets/d/1mU_neITBXVZ_M5qFl6gYDyhHs6P7qrpA/edit?usp=sharing&ouid=106619900367672866588&rtpof=true&sd=true) |
 [Alexandre Majchrzak]() |
 [Julien Pierre Barozet](https://docs.google.com/spreadsheets/d/1H_-kegxXi01HpkGJfEG4LE3qZiioE-h8/edit?usp=sharing&ouid=111772848728395684362&rtpof=true&sd=true)
+
+#### Architecture of the App
+https://lucid.app/lucidchart/e6c82ff2-b0c7-4b08-8564-f81cd8183538/edit?viewport_loc=1033%2C-270%2C2239%2C1705%2Cm-5o7ONTd-nK&invitationId=inv_bf6c20bb-06e1-4ccd-ab71-662c32d67c0c
