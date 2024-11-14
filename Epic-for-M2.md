@@ -16,3 +16,7 @@ As a curious user, I want to be able to use the app anonymously so I can browse 
 ##### 6: A way to see where I am
 As a lost user, I want to be able to geolocalize myself so I can quickly see which parkings are closest to me on the map
 
+##### 7: A way to show my favorite spots
+As a recurring user, I want to be able to pin my favorite spots so I can find them easier
+
+
