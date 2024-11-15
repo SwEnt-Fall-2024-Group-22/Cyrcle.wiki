@@ -5,7 +5,7 @@
 - For each tile, every parkings on it is fetched at the same time.
 - For each tile, the data is requested from the database only once then it is cached.
 - We load each tile in the view of the user + some more for fluidity.
-The tiles are currently 0.1x0.1, they are modular and can be adapted
+- The tiles are currently 0.1x0.1, they are modular and can be adapted
 
 
 ## How the parkings are fetched on the list screen.
