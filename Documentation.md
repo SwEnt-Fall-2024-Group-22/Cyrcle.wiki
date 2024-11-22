@@ -1,5 +1,7 @@
 # Users
 
+# Parkings
+
 ## How the parkings are fetched on the map screen.
 - The map is segmented into tiles. 
 - For each tile, every parkings on it is fetched at the same time.
