@@ -1,6 +1,6 @@
 ### Welcome to the Cyrcle wiki!
 
-- [[Documentation]] To learn about how our apps run behind the door 
+- [[Documentation]] To learn how our app run sbehind the door 
 - [[External Ressources]]
 
 ##### About M1
