@@ -1,3 +1,9 @@
+# Offline
+
+![image](https://github.com/user-attachments/assets/8c8bdd0e-56ea-4079-9236-a934ddec68a7)
+
+
+
 # Users
 ## Sign-in
 <img width="824" alt="image" src="https://github.com/user-attachments/assets/13407d50-c833-468c-a4f9-78760ebb55d5">
