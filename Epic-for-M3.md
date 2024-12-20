@@ -10,7 +10,7 @@ As a forgetful user, I want to be able to record my bike's location so I'm sure 
 ### 4. A way to search meaningfully
 As a busy user, I want to quickly look up Parking spots near a specific location so I can find them efficiently where I'm going
 
-### 5. A reward system
+### 5. A way to be rewarded
 As a dedicated user, I want to be able to be rewarded for my contributions so I can proudly display my work and want to contribute more
 
 ### 6. A way to interact in fun ways
